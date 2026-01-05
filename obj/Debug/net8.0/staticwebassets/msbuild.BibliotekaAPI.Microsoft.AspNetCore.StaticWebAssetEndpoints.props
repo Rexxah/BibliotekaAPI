@@ -1,0 +1,16 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/BibliotekaAPI/index.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-TMPy0SkaSwBrOx8bYid8JtH7dKFovN5HLyB0sk\u002BI4Qo="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"11859"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022TMPy0SkaSwBrOx8bYid8JtH7dKFovN5HLyB0sk\u002BI4Qo=\u0022"},{"Name":"Last-Modified","Value":"Mon, 05 Jan 2026 13:12:49 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BibliotekaAPI/index.w7zw90uf7h.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"w7zw90uf7h"},{"Name":"integrity","Value":"sha256-TMPy0SkaSwBrOx8bYid8JtH7dKFovN5HLyB0sk\u002BI4Qo="},{"Name":"label","Value":"_content/BibliotekaAPI/index.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"11859"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022TMPy0SkaSwBrOx8bYid8JtH7dKFovN5HLyB0sk\u002BI4Qo=\u0022"},{"Name":"Last-Modified","Value":"Mon, 05 Jan 2026 13:12:49 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

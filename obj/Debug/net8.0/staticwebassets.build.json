@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "Hash": "Giy4oZfryejxn2SNcOteb/+mUFp4aW8PEyA5bdGVUf8=",
+  "Source": "BibliotekaAPI",
+  "BasePath": "_content/BibliotekaAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "BibliotekaAPI\\wwwroot",
+      "Source": "BibliotekaAPI",
+      "ContentRoot": "C:\\Users\\PC\\source\\repos\\BibliotekaAPI\\wwwroot\\",
+      "BasePath": "_content/BibliotekaAPI",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\PC\\source\\repos\\BibliotekaAPI\\wwwroot\\index.html",
+      "SourceId": "BibliotekaAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\PC\\source\\repos\\BibliotekaAPI\\wwwroot\\",
+      "BasePath": "_content/BibliotekaAPI",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "w7zw90uf7h",
+      "Integrity": "TMPy0SkaSwBrOx8bYid8JtH7dKFovN5HLyB0sk+I4Qo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "index.html",
+      "AssetFile": "C:\\Users\\PC\\source\\repos\\BibliotekaAPI\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "11859"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TMPy0SkaSwBrOx8bYid8JtH7dKFovN5HLyB0sk+I4Qo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 05 Jan 2026 13:12:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TMPy0SkaSwBrOx8bYid8JtH7dKFovN5HLyB0sk+I4Qo="
+        }
+      ]
+    },
+    {
+      "Route": "index.w7zw90uf7h.html",
+      "AssetFile": "C:\\Users\\PC\\source\\repos\\BibliotekaAPI\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "11859"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TMPy0SkaSwBrOx8bYid8JtH7dKFovN5HLyB0sk+I4Qo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 05 Jan 2026 13:12:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "w7zw90uf7h"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TMPy0SkaSwBrOx8bYid8JtH7dKFovN5HLyB0sk+I4Qo="
+        }
+      ]
+    }
+  ]
+}
